@@ -19,7 +19,9 @@ Use that to create your Slack account and/or become a member of that team.
 
 Please use your **real, full name** when signing up, so we can match up who you are.
 
-When you arrive, say hello on the `#_orientation` channel. Any "getting started" type of questions, please 
+When you arrive, say hello on the `#_orientation` channel. Any "getting started" type of questions, please ask them here.
+
+![](http://i.imgur.com/SExD9I6.png)
 
 ### Repl.it
 
@@ -27,16 +29,22 @@ Like Slack, you will receive an invite via email to join our classroom located o
 
 Use it to create your Repl.it Classroom account. Again, please use your **real, full name** when signing up.
 
+![Sign In Page](http://i.imgur.com/A7gSP5q.png)
+
 
 ## What to do
 
 When you arrive in Repl.it you will land on a page that with a dashboard with the title `My Enrollments`.
+
+![My Enrollments](http://i.imgur.com/xrHBrxt.png)
 
 At the bottom of the page, there will be a section titled `Classrooms`, under which will be listed the `Module 0: Diagnostic` in a clickable box.
 
 Click on this box to enter the classroom. 
 
 Within it, you will see a short list of problems. 
+
+![Assignment List](http://i.imgur.com/itRQCdN.png)
 
 In order to pass the diagnostic, you will need to complete ALL of the problems by getting all of the tests to pass.
 
@@ -52,21 +60,33 @@ The console will have the words `Native Browser Javascript` written at the top. 
 
 Within the `starter code`, written on the upper left hand section of the display, there will be a function, within which you will find the comment “// your code here”. This is where you will be implementing a solution to the problem described in the instructions.
 
+![Assignment Code Editor](http://i.imgur.com/CEqdY0b.png)
+
 Once you feel you have completed the exercise, you can click the green “Submit” button, located on the upper right hand corner of the page.
 
 Another smaller display will pop up telling you whether or not you have passed all of the tests. It will either list that you have some failed tests, listed in red, or that all tests have passed.
 
+
+
 If all tests pass, simply click `Submit` and move on to the next problem.
+
+![](http://i.imgur.com/R1FOxRv.png)
 
 If there are any failed tests, they will appear red, meaning you have not solved the problem. DO NOT CLICK `Submit Anyway` as this will mean that you have given up.
 
+![](http://i.imgur.com/z53bRZX.png)
+
 Rather than this, you can click on each test, or click `What’s Wrong”`, in order to see what is going on within the test, and why your answer has failed.
+
+![](http://i.imgur.com/Ujh0gHm.png)
 
 At this point, you should click `Keep Trying`, which will return you to the problem, where you can adjust your answer until all the tests pass.
 
 You will know you have completed the diagnostic when all three problems are listed as `Completed` in green text, within your `Assignments` page.
 
-At this point you should write a message in the Slack channel `#announce_completion`, saying you have completed the Diagnostic, and await further instructions.
+![](http://i.imgur.com/wKVxHBm.png)
+
+After all assignment appear as `Completed` should write a message in the Slack channel `#announce_completion`, saying you have completed the Diagnostic, and await further instructions.
 
 ## FAQ
 
