@@ -8,7 +8,6 @@ We also call this "Module 0", the first of 4 modules in the prep course.
 
 Your goal is to demonstrate (to yourself, mostly) that you have learned enough fundamentals of JavaScript and programming to be able to efficiently dive into the main course material.
 
-
 ## Setup
 
 ### Slack
@@ -86,7 +85,9 @@ You will know you have completed the diagnostic when all three problems are list
 
 ![](http://i.imgur.com/wKVxHBm.png)
 
-After all assignment appear as `Completed` should write a message in the Slack channel `#announce_completion`, saying you have completed the Diagnostic, and await further instructions.
+## What to do when you're done
+
+After all assignments are `Completed`, please write a message in the Slack channel `#announce_completion`, saying you have completed the Diagnostic, and await further instructions.
 
 ## FAQ
 
