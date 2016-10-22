@@ -76,7 +76,7 @@ If there are any failed tests, they will appear red, meaning you have not solved
 
 ![](http://i.imgur.com/z53bRZX.png)
 
-Rather than this, you can click on each test, or click `What’s Wrong”`, in order to see what is going on within the test, and why your answer has failed.
+Rather than this, you can click on each test, or click `What’s Wrong`, in order to see what is going on within the test, and why your answer has failed.
 
 ![](http://i.imgur.com/Ujh0gHm.png)
 
