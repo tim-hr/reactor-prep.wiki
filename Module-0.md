@@ -29,7 +29,7 @@ Use [this link](https://repl.it/classroom/invite/ulPK04) join our classroom loca
 
 Use it to create your Repl.it Classroom account. Again, please use your **real, full name** when signing up.
 
-![Sign In Page](http://i.imgur.com/A7gSP5q.png)
+<a href="https://repl.it/classroom/invite/ulPK04"><img src="http://i.imgur.com/A7gSP5q.png" /></a>
 
 
 ## What to do
