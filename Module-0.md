@@ -25,7 +25,7 @@ When you arrive, say hello on the `#_orientation` channel. Any "getting started"
 
 ### Repl.it
 
-Like Slack, you will receive an invite via email to join our classroom located on Repl.it.
+Use [this link](https://repl.it/classroom/invite/ulPK04) join our classroom located on Repl.it.
 
 Use it to create your Repl.it Classroom account. Again, please use your **real, full name** when signing up.
 
