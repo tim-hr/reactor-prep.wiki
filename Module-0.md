@@ -6,7 +6,7 @@ We also call this "Module 0", the first of 4 modules in the prep course.
 
 ## The Goal
 
-Your goal is to demonstrate (to yourself, mostly) that you have learned enough fundamentals of JavaScript and programming to be able to efficiently dive into the main course material.
+Your goal is to demonstrate (to yourself, mostly) that you have learned enough fundamentals of JavaScript and programming to be able to efficiently dive into the main course material. **With that in mind, you should expect to complete the Diagnostic within about 2 hours, without the aid of any other live person. Please do not ask the staff or other students about the Diagnostic questions.**
 
 ## Setup
 
