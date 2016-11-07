@@ -18,7 +18,9 @@ Use that to create your Slack account and/or become a member of that team.
 
 Please use your **real, full name** when signing up, so we can match up who you are.
 
-When you arrive, say hello on the `#_orientation` channel. Any "getting started" type of questions, please ask them here.
+When you arrive, say hello on the `#_orientation` channel and upload a profile picture of yourself into Slack.
+
+Any "getting started" type of questions, please ask them here.
 
 ![](http://i.imgur.com/SExD9I6.png)
 
